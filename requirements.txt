@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+requests
+crewai
+pyyaml
+matplotlib
+numpy
